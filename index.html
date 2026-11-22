@@ -6811,6 +6811,8 @@ function _applyI18n() {
     // A visible result is re-rendered from the stored data (same call switchTab makes) so its labels follow the language.
     var oc = document.getElementById('output-content');
     if (oc && oc.classList.contains('show') && oc.querySelector('.intelligence-block') && window._lastNironData && typeof renderTabContent === 'function') renderTabContent(activeTab, window._lastNironData);
+    // Step 4: translate text that modules and static sections render (exact-match dictionary lookup; restores English for EN).
+    if (window.NIRON_I18N && typeof NIRON_I18N.refresh === 'function') NIRON_I18N.refresh();
   } catch (e) {}
 }
 
