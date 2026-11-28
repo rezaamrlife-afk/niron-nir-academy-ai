@@ -1,4 +1,3 @@
-
 {
   "version": 2,
   "functions": {
@@ -35,6 +34,18 @@
     {
       "src": "/sw.js",
       "dest": "/sw.js"
+    },
+    {
+      "src": "/i18n.js",
+      "dest": "/i18n.js"
+    },
+    {
+      "src": "/manifest.fa.json",
+      "dest": "/manifest.fa.json"
+    },
+    {
+      "src": "/manifest.tr.json",
+      "dest": "/manifest.tr.json"
     },
     {
       "src": "/icons/(.*)",
