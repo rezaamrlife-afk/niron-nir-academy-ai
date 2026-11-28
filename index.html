@@ -6079,7 +6079,7 @@ async function runNiron() {
       cefr_level:      cefr,
       ielts_band:      ielts,
       type:            selectedType,
-      mother_language: window._selectedLang || null,
+      mother_language: _aiLang(),
     });
 
     if (response.status === 'error') {
@@ -6106,7 +6106,7 @@ async function runNiron() {
     showContent(`<div style="padding:2rem;text-align:center;">
       <div style="font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:2px;color:#c94c4c;">
         ⚠ ${_L('err.processing', 'INTELLIGENCE PROCESSING ERROR')}<br><br>
-        <span style="font-size:12px;color:var(--white-dim);">${err.message}</span>
+        <span style="font-size:12px;color:var(--white-dim);">${_uiErr(err.message)}</span>
       </div>
     </div>`);
   } finally {
@@ -6565,7 +6565,7 @@ function clearAuthErrors() {
 }
 function showError(id, msg) {
   const el = document.getElementById(id);
-  if (el) { el.textContent = msg; el.classList.add('show'); }
+  if (el) { el.textContent = _uiErr(msg); el.classList.add('show'); }
 }
 function setLoading(btnId, loading) {
   const btn = document.getElementById(btnId);
@@ -6797,6 +6797,16 @@ function setLang(code) {
 }
 
 // i18n helpers (i18n.js is loaded before this script; guarded so the app still works without it).
+// AI output language is independent of the UI language: every AI-generated learning output stays English.
+// The APIs still accept mother_language (null = English only, no translation fields); the UI language is never sent.
+function _aiLang() { return null; }
+// Error text for the UI: English unchanged; FA/TR get the dictionary translation or a translated generic message.
+function _uiErr(m) {
+  m = (m === undefined || m === null) ? '' : String(m);
+  if (_lang() === 'en' || !m) return m;
+  var tx = _tx(m);
+  return (tx && tx !== m) ? tx : _t('err.generic', 'Something went wrong. Please try again.');
+}
 function _t(key, fallback) { return (typeof window.t === 'function') ? window.t(key, fallback) : fallback; }
 function _applyI18n() {
   try {
@@ -7341,7 +7351,7 @@ var VocabHub = {
       value: this.state.value,
       cefr_level: this.state.cefr_level,
       count: this.state.count,
-      mother_language: window._selectedLang || null
+      mother_language: _aiLang()
     };
 
     try {
@@ -7357,7 +7367,7 @@ var VocabHub = {
         this.state.revealed = (this.state.mode !== 'active');
         this.state.phase = 'learn';
       } else {
-        this.state.errorMsg = (data && data.error) ? data.error : 'No vocabulary returned.';
+        this.state.errorMsg = _uiErr((data && data.error) ? data.error : 'No vocabulary returned.');
         this.state.phase = 'error';
       }
     } catch (e) {
@@ -8270,7 +8280,7 @@ var NIRONDict = (function () {
   function store() { try { return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { return {}; } }
   function cget(k) { var c = store()[k]; return c && c.e ? c.e : null; }
   function cset(k, e) { try { var c = store(); c[k] = { t: Date.now(), e: e }; var ks = Object.keys(c); if (ks.length > MAX) { ks.sort(function (a, b) { return c[a].t - c[b].t; }).slice(0, ks.length - MAX).forEach(function (x) { delete c[x]; }); } localStorage.setItem(KEY, JSON.stringify(c)); } catch (e2) {} }
-  function lang() { return window._selectedLang === 'fa' || window._selectedLang === 'tr' ? window._selectedLang : null; }
+  function lang() { return _aiLang(); }
   function ckey(w, l) { return String(w).toLowerCase().trim() + '|' + (l || 'B1') + '|' + (lang() || ''); }
   function hl(text, word) {
     var t = esc(text), w = String(word || '').trim(); if (!w) return t;
