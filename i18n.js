@@ -2973,6 +2973,138 @@
     if (mo) mo.takeRecords();
   }
 
+  // ───────────────────────────────────────────────────────────────────────────
+  // Gap fill: toasts, auth/server errors and JS-built labels that had no dictionary entry.
+  // Added through extend() so every existing key stays untouched. Pattern entries use {w}/{n}.
+  // ───────────────────────────────────────────────────────────────────────────
+  extend({
+  "gap.offline_sample": [
+    "Offline — showing sample results",
+    "آفلاین — نتایج نمونه نمایش داده می‌شود",
+    "Çevrimdışı — örnek sonuçlar gösteriliyor"
+  ],
+  "gap.install_hint": [
+    "To install: tap Share → \"Add to Home Screen\" (mobile) or use browser menu (desktop)",
+    "برای نصب: روی «اشتراک‌گذاری» بزنید و «افزودن به صفحه اصلی» را انتخاب کنید (موبایل) یا از منوی مرورگر استفاده کنید (دسکتاپ)",
+    "Yüklemek için: Paylaş → \"Ana Ekrana Ekle\" seçeneğine dokunun (mobil) veya tarayıcı menüsünü kullanın (masaüstü)"
+  ],
+  "gap.saved_load_fail": [
+    "Could not load saved outputs",
+    "بارگذاری خروجی‌های ذخیره‌شده ممکن نشد",
+    "Kayıtlı çıktılar yüklenemedi"
+  ],
+  "gap.saved_load_fail_dot": [
+    "Could not load saved outputs.",
+    "بارگذاری خروجی‌های ذخیره‌شده ممکن نشد.",
+    "Kayıtlı çıktılar yüklenemedi."
+  ],
+  "gap.saved_none": [
+    "No saved outputs yet.",
+    "هنوز خروجی ذخیره‌شده‌ای وجود ندارد.",
+    "Henüz kayıtlı çıktı yok."
+  ],
+  "gap.practise_ctx": [
+    "Practise in context",
+    "تمرین در بافت جمله",
+    "Bağlam içinde alıştırma"
+  ],
+  "gap.lab_synced": [
+    "Learning Lab progress is now synced to your account",
+    "پیشرفت آزمایشگاه یادگیری اکنون با حساب شما همگام‌سازی می‌شود",
+    "Öğrenme Laboratuvarı ilerlemeniz artık hesabınızla eşitleniyor"
+  ],
+  "gap.no_gap_sentence": [
+    "This word has no usable example sentence for gap-fill.",
+    "این واژه جمله‌ی مثال قابل‌استفاده‌ای برای تمرین جای‌خالی ندارد.",
+    "Bu kelimenin boşluk doldurma için kullanılabilir örnek cümlesi yok."
+  ],
+  "gap.self_check_missed": [
+    "Your sentence missed an automatic check, so it was not counted as mastered.",
+    "جمله‌ی شما در یک بررسی خودکار موفق نشد، بنابراین به‌عنوان تسلط‌یافته شمرده نشد.",
+    "Cümleniz otomatik kontrolü geçemedi, bu yüzden ustalaşılmış olarak sayılmadı."
+  ],
+  "gap.sentence_must_contain": [
+    "Your sentence needs to contain “{w}” (or a form of it).",
+    "جمله‌ی شما باید شامل «{w}» (یا یکی از صورت‌های آن) باشد.",
+    "Cümleniz “{w}” sözcüğünü (veya bir biçimini) içermelidir."
+  ],
+  "gap.ai_not_loaded": [
+    "AI Service not loaded.",
+    "سرویس هوش مصنوعی بارگذاری نشده است.",
+    "Yapay zekâ hizmeti yüklenmedi."
+  ],
+  "gap.ai_error": [
+    "AI Service returned an error.",
+    "سرویس هوش مصنوعی خطا برگرداند.",
+    "Yapay zekâ hizmeti bir hata döndürdü."
+  ],
+  "gap.go_engine_card": [
+    "Go to engine card",
+    "رفتن به کارت موتور",
+    "Motor kartına git"
+  ],
+  "gap.go_page": [
+    "Go to page {n}",
+    "رفتن به صفحه {n}",
+    "{n}. sayfaya git"
+  ],
+  "gap.alt_character": [
+    "NIRON Character",
+    "شخصیت NIRON",
+    "NIRON karakteri"
+  ],
+  "gap.alt_logo": [
+    "NIR Academy Logo",
+    "لوگوی NIR Academy",
+    "NIR Academy logosu"
+  ],
+  "err.generic": [
+    "Something went wrong. Please try again.",
+    "مشکلی پیش آمد. لطفاً دوباره تلاش کنید.",
+    "Bir şeyler ters gitti. Lütfen tekrar deneyin."
+  ],
+  "err.sb_invalid_login": [
+    "Invalid login credentials",
+    "ایمیل یا گذرواژه نادرست است.",
+    "E-posta veya şifre hatalı."
+  ],
+  "err.sb_not_confirmed": [
+    "Email not confirmed",
+    "ایمیل شما هنوز تأیید نشده است.",
+    "E-posta adresiniz henüz doğrulanmadı."
+  ],
+  "err.sb_already_registered": [
+    "User already registered",
+    "این ایمیل قبلاً ثبت‌نام شده است.",
+    "Bu e-posta zaten kayıtlı."
+  ],
+  "err.sb_rate_limit": [
+    "Email rate limit exceeded",
+    "تعداد درخواست‌ها بیش از حد مجاز است. کمی بعد دوباره تلاش کنید.",
+    "İstek sınırı aşıldı. Lütfen biraz sonra tekrar deneyin."
+  ],
+  "err.sb_password_short": [
+    "Password should be at least 6 characters.",
+    "گذرواژه باید دست‌کم 6 نویسه باشد.",
+    "Şifre en az 6 karakter olmalıdır."
+  ],
+  "err.sb_email_format": [
+    "Unable to validate email address: invalid format",
+    "قالب نشانی ایمیل نامعتبر است.",
+    "E-posta adresi biçimi geçersiz."
+  ],
+  "err.sb_wait": [
+    "For security purposes, you can only request this after {n} seconds.",
+    "به دلایل امنیتی، فقط پس از {n} ثانیه می‌توانید این درخواست را دوباره ارسال کنید.",
+    "Güvenlik nedeniyle bu isteği yalnızca {n} saniye sonra tekrar gönderebilirsiniz."
+  ],
+  "err.fetch_failed": [
+    "Failed to fetch",
+    "اتصال به سرور برقرار نشد. دوباره تلاش کنید.",
+    "Sunucuya bağlanılamadı. Lütfen tekrar deneyin."
+  ]
+});
+
   var api = { t: t, apply: apply, refresh: refresh, extend: extend, translateTree: translateTree, autoText: autoText, getLang: getLang, supported: SUPPORTED.slice(), dict: DICT };
 
   root.NIRON_I18N = api;
