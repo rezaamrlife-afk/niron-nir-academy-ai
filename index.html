@@ -6811,6 +6811,7 @@ function _applyI18n() {
     // A visible result is re-rendered from the stored data (same call switchTab makes) so its labels follow the language.
     var oc = document.getElementById('output-content');
     if (oc && oc.classList.contains('show') && oc.querySelector('.intelligence-block') && window._lastNironData && typeof renderTabContent === 'function') renderTabContent(activeTab, window._lastNironData);
+    _applyMeta();
     // Step 4: translate text that modules and static sections render (exact-match dictionary lookup; restores English for EN).
     if (window.NIRON_I18N && typeof NIRON_I18N.refresh === 'function') NIRON_I18N.refresh();
   } catch (e) {}
@@ -6838,6 +6839,23 @@ function _L(key, fallback) {
 // Fixed schema names (progression stages, input type) are translated by exact value; anything else is left as is.
 function _Lmap(map, v) { return (v && Object.prototype.hasOwnProperty.call(map, v)) ? _L(map[v], v) : v; }
 function _loaderMsg(i) { return _t('load.' + i, _loadingMessages[i]); }
+
+// ── Step 5 helpers ──
+// Translate an exact English string through the dictionary (returns the English text unchanged for EN / unknown text).
+function _tx(en) { var ai = window.NIRON_I18N; return (ai && typeof ai.autoText === 'function' && ai.autoText(en)) || en; }
+// Date locale follows the app language (Gregorian calendar and Latin digits for Persian); undefined keeps the browser default for EN.
+function _loc() { var l = _lang(); return l === 'fa' ? 'fa-u-ca-gregory-nu-latn' : (l === 'tr' ? 'tr' : undefined); }
+var _META_TITLE = document.title;
+// Page title, meta description and PWA manifest follow the language (English restored for EN).
+function _applyMeta() {
+  try {
+    document.title = _tx(_META_TITLE);
+    var md = document.querySelector('meta[name="description"]');
+    if (md) { if (!md.hasAttribute('data-en')) md.setAttribute('data-en', md.getAttribute('content')); md.setAttribute('content', _tx(md.getAttribute('data-en'))); }
+    var lk = document.querySelector('link[rel="manifest"]');
+    if (lk) { var l = _lang(); lk.setAttribute('href', l === 'fa' ? '/manifest.fa.json' : (l === 'tr' ? '/manifest.tr.json' : '/manifest.json')); }
+  } catch (e) {}
+}
 
 // Wrappers kept for existing inline handlers and the command palette.
 function setMobLang(btn, lang) { setLang(lang); }
@@ -7119,7 +7137,7 @@ async function showSaved() {
       return;
     }
     list.innerHTML = data.map(function(r) {
-      const d = r.created_at ? new Date(r.created_at).toLocaleDateString() : '';
+      const d = r.created_at ? new Date(r.created_at).toLocaleDateString(_loc()) : '';
       return '<div class="sv-item"><div class="sv-topic">' + _svEsc(r.topic || '—') + '</div>' +
         '<div class="sv-meta">' + [r.output_type, r.cefr_level, r.ielts_band ? 'Band ' + r.ielts_band : '', d]
           .filter(Boolean).map(_svEsc).join(' · ') + '</div></div>';
@@ -7187,7 +7205,7 @@ async function showDashboard() {
         }).join('') + '</div>' +
       '<div class="acct-card"><div class="acct-card-title">⬡ Recent Outputs</div>' +
         rows.slice(0, 5).map(function(r) {
-          const d = r.created_at ? new Date(r.created_at).toLocaleDateString() : '';
+          const d = r.created_at ? new Date(r.created_at).toLocaleDateString(_loc()) : '';
           return '<div class="sv-item"><div class="sv-topic">' + _svEsc(r.topic || '—') + '</div>' +
             '<div class="sv-meta">' + [r.output_type, d].filter(Boolean).map(_svEsc).join(' · ') + '</div></div>';
         }).join('') + '</div>';
@@ -8212,7 +8230,7 @@ function act(a,el){var c,q;switch(a){
  case'gnext':if(S.g)S.g.cur=null;render();break;
  case'exp':{var b=new Blob([JSON.stringify(D)],{type:'application/json'}),u=URL.createObjectURL(b),a2=document.createElement('a'),d=new Date();a2.href=u;a2.download='niron-lab-backup-'+d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)+'.json';document.body.appendChild(a2);a2.click();a2.remove();setTimeout(function(){URL.revokeObjectURL(u)},500);break}
  case'imp':{var f=$('#lab-file');if(f)f.click();break}
- case'clr':if(confirm('Delete all Learning Lab data on this device? Export a backup first if you may need it.')){D=fresh();S.rev=null;S.q=null;S.p=null;S.g=null;save();render()}break}}
+ case'clr':if(confirm(_tx('Delete all Learning Lab data on this device? Export a backup first if you may need it.'))){D=fresh();S.rev=null;S.q=null;S.p=null;S.g=null;save();render()}break}}
 function open(tab){load();if(tab&&/^(dash|review|context|network|grammar|diag)$/.test(tab))S.tab=tab;S.rev=null;S.q=null;if(S.tab==='review')startRev(false);S.lastFocus=document.activeElement;ov.classList.add('lab-show');document.body.classList.add('lab-open');render();ov.scrollTop=0;var x=$('.lab-x',ov);if(x)x.focus({preventScroll:true})}
 function close(){ov.classList.remove('lab-show');document.body.classList.remove('lab-open');live();if(S.lastFocus&&S.lastFocus.focus)try{S.lastFocus.focus()}catch(e){}}
 function init(){ov=$('#lab-overlay');view=$('#lab-view');if(!ov||!view)return;load();live();badge();
@@ -8224,7 +8242,7 @@ function init(){ov=$('#lab-overlay');view=$('#lab-view');if(!ov||!view)return;lo
   if(typed())return;
   if(S.tab==='review'&&S.rev&&S.rev.i<S.rev.q.length){if(!S.rev.shown&&(e.key===' '||e.key==='Enter')&&t.tagName!=='BUTTON'){e.preventDefault();act('show')}else if(S.rev.shown&&/^[1-4]$/.test(e.key)){act('grade',{getAttribute:function(){return String(+e.key-1)}})}}
   if(S.tab==='context'&&S.sub==='cloze'&&S.q&&!S.q.res&&S.q.opts&&S.cm==='choose'&&/^[1-4]$/.test(e.key)){act('opt',{getAttribute:function(){return String(+e.key-1)}})}});
- ov.addEventListener('change',function(e){if(e.target.id!=='lab-file')return;var f=e.target.files&&e.target.files[0];if(!f)return;var r=new FileReader();r.onload=function(){try{var j=JSON.parse(r.result);if(!j||j.v!==1||!j.words||typeof j.words!=='object'||Array.isArray(j.words))throw 0;if(!confirm('Replace the Learning Lab data on this device with this backup ('+Object.keys(j.words).length+' words)?'))return;localStorage.setItem(KEY,JSON.stringify(j));load();S.rev=null;S.q=null;S.p=null;S.g=null;save();render();toast('Backup imported.','success')}catch(x){toast('That file is not a valid Learning Lab backup.','error')}};r.onerror=function(){toast('That file could not be read.','error')};r.readAsText(f);e.target.value=''});
+ ov.addEventListener('change',function(e){if(e.target.id!=='lab-file')return;var f=e.target.files&&e.target.files[0];if(!f)return;var r=new FileReader();r.onload=function(){try{var j=JSON.parse(r.result);if(!j||j.v!==1||!j.words||typeof j.words!=='object'||Array.isArray(j.words))throw 0;if(!confirm(_tx('Replace the Learning Lab data on this device with this backup ('+Object.keys(j.words).length+' words)?')))return;localStorage.setItem(KEY,JSON.stringify(j));load();S.rev=null;S.q=null;S.p=null;S.g=null;save();render();toast('Backup imported.','success')}catch(x){toast('That file is not a valid Learning Lab backup.','error')}};r.onerror=function(){toast('That file could not be read.','error')};r.readAsText(f);e.target.value=''});
  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&ov.classList.contains('lab-show')&&!(window.VocabHub&&$('#vh-overlay')&&getComputedStyle($('#vh-overlay')).display!=='none'))close()});
  window.addEventListener('storage',function(e){if(e.key!==KEY||!D)return;load();badge();live();if(ov.classList.contains('lab-show')&&!typed())render()});
  var rz;window.addEventListener('resize',function(){clearTimeout(rz);rz=setTimeout(function(){if(ov.classList.contains('lab-show')&&S.tab==='network')render()},200)});
@@ -8512,7 +8530,7 @@ function build(){
  var goalC=card('Daily goal','<div class="pd-goal"><div class="pd-ring" style="background:conic-gradient(var(--gold) '+(gp*3.6)+'deg,var(--white-faint) 0)"><span>'+gp+'%</span></div><div style="min-width:0;flex:1 1 150px"><p class="pd-sub" style="margin:0 0 .6rem"><b style="color:var(--white)">'+today+'</b> of '+G+' practice answers today</p><div class="pd-seg" style="margin:0">'+[10,20,30,50].map(function(n){return '<button type="button" class="'+(n===G?'on':'')+'" onclick="NIRONProgress.goal('+n+')">'+n+'/day</button>'}).join('')+'</div></div></div>');
  /* activity */
  var bars=[],mx=1,i,tot=0,act=0;for(i=R-1;i>=0;i--){var k=dayN(i),v=days[k]||0;bars.push([k,v]);if(v>mx)mx=v;tot+=v;if(v)act++}
- var fmt=function(t){var d=new Date(t);return d.toLocaleDateString(undefined,{month:'short',day:'numeric'})};
+ var fmt=function(t){var d=new Date(t);return d.toLocaleDateString(_loc(),{month:'short',day:'numeric'})};
  var actC=card('Practice activity','<div class="pd-seg">'+[7,30,90].map(function(n){return '<button type="button" class="'+(n===R?'on':'')+'" onclick="NIRONProgress.range('+n+')">'+n+' days</button>'}).join('')+'</div><div class="pd-bars" role="img" aria-label="Practice answers per day, last '+R+' days">'+bars.map(function(b){return '<i class="'+(b[1]?'':'z')+'" style="height:'+(b[1]?Math.max(4,Math.round(b[1]/mx*100)):2)+'%" title="'+fmt(b[0])+': '+b[1]+'"></i>'}).join('')+'</div><div class="pd-axis"><span>'+fmt(bars[0][0])+'</span><span>'+fmt(bars[bars.length-1][0])+'</span></div><p class="pd-note">'+tot+' answers on '+act+' active day'+(act===1?'':'s')+' in this period.</p>');
  /* weekly accuracy */
  var wk=[];for(i=7;i>=0;i--){var a=dayN(i*7+6),e=dayN(i*7-1);var s=log.filter(function(x){return x.t>=a&&x.t<e});wk.push({n:s.length,p:pct(s.reduce(function(q,x){return q+x.ok},0),s.length),l:fmt(a)})}
@@ -8550,7 +8568,7 @@ function build(){
  var partial=total>rows.length?'<p class="pd-note">Based on the latest '+rows.length+' of '+total+' outputs.</p>':'';
  var svC=total?card('Saved outputs','<div class="pd-kpis" style="margin-bottom:.8rem"><div class="pd-kpi"><b>'+total+'</b><span>Total saved</span></div><div class="pd-kpi"><b>'+thisM+'</b><span>This month</span></div><div class="pd-kpi"><b>'+lastM+'</b><span>Last month</span></div></div>'+types.map(function(k){return meter(k,pct(bt[k],tmx),false,bt[k])}).join('')+partial):card('Saved outputs','<p class="pd-sub" style="margin:0">No saved outputs yet. Save a result with the ↓ button to see stats here.</p>');
  var tpC=topics.length?card('Top topics','<ul class="pd-list">'+topics.map(function(t){return '<li><span>'+esc(t.t)+'</span><span>×'+t.n+'</span></li>'}).join('')+'</ul>'):'';
- var rcC=rows.length?card('Recent outputs',rows.slice(0,5).map(function(r){var dd=r.created_at?new Date(r.created_at):null,d=dd&&!isNaN(dd)?dd.toLocaleDateString():'';return '<div class="sv-item"><div class="sv-topic">'+esc(r.topic||'—')+'</div><div class="sv-meta">'+[r.output_type,d].filter(Boolean).map(esc).join(' · ')+'</div></div>'}).join('')):'';
+ var rcC=rows.length?card('Recent outputs',rows.slice(0,5).map(function(r){var dd=r.created_at?new Date(r.created_at):null,d=dd&&!isNaN(dd)?dd.toLocaleDateString(_loc()):'';return '<div class="sv-item"><div class="sv-topic">'+esc(r.topic||'—')+'</div><div class="sv-meta">'+[r.output_type,d].filter(Boolean).map(esc).join(' · ')+'</div></div>'}).join('')):'';
  var empty=!ws.length&&!log.length?'<div class="acct-card"><div class="sv-msg" style="padding:0">No Learning Lab practice recorded in this browser yet. Add words from the Vocabulary Hub and practise in the Lab — your progress will appear here automatically.</div></div>':'';
  return '<div class="pd-wrap">'+kp+empty+'<div class="pd-row">'+goalC+insC+'</div>'+actC+'<div class="pd-row">'+wkC+fcC+'</div><div class="pd-row">'+skC+pipC+'</div><div class="pd-row">'+cefC+wkW+'</div><div class="pd-row">'+svC+tpC+'</div>'+rcC+'<p class="pd-note">Your progress is synced to your account, with offline access on this device.</p></div>'}
 function draw(){if(host)host.innerHTML=build()}
