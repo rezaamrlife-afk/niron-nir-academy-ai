@@ -719,6 +719,203 @@
       "lab.your_lab_is_empty_generate_a_set_i": "Your Lab is empty. Generate a set in the Vocabulary Hub, add it to your Lab, and this panel will track your progress.",
       "lab.accepted": "Accepted:",
       "lab.active_session": "● Active Session",
+
+      // Page title and description
+      "meta.niron_adaptive_language_intelligen": "NIRON — Adaptive Language Intelligence System",
+      "meta.adaptive_language_intelligence_sys": "Adaptive Language Intelligence System for English learning — CEFR diagnosis, vocabulary, grammar, and IELTS preparation powered by AI.",
+
+      // Confirmation dialogs
+      "dlg.delete_all_learning_lab_data_on_th": "Delete all Learning Lab data on this device? Export a backup first if you may need it.",
+      "dlg.replace_the_learning_lab_data_on_t": "Replace the Learning Lab data on this device with this backup ({n} words)?",
+
+      // Learning Lab: dynamic text
+      "lab5.build_your_deck": "Build your deck",
+      "lab5.generate_a_set_in_the_vocabulary_h": "Generate a set in the Vocabulary Hub, then add it to your Lab.",
+      "lab5.generate_a_vocabulary_set_in_the_v": "Generate a vocabulary set in the Vocabulary Hub and press \"Add to Learning Lab\". Your words will appear here, scheduled for review.",
+      "lab5.the_network_needs_at_least_3_words": "The network needs at least 3 words. Add a set from the Vocabulary Hub to see how they connect.",
+      "lab5.you_missed_this_one_last_time": "You missed this one last time.",
+      "lab5.shared_collocation_term_x": "shared collocation term: {w}",
+      "lab5.production": "Production",
+      "lab5.collocation": "Collocation",
+      "lab5.spaced_review": "Spaced review",
+      "lab5.weakest_link_x_x_strongest_x_x": "Weakest link: {w} ({n}%). Strongest: {v} ({m}%).",
+      "lab5.strongest_x_x": "Strongest: {w} ({n}%).",
+      "lab5.weakest_link_x_x": "Weakest link: {w} ({n}%).",
+      "lab5.x_x_accuracy": "{w} — {n}% accuracy",
+      "lab5.x_made_x": "{w} — made {n}×",
+      "lab5.below_60_over_x_attempts": "Below 60% over {n} attempts.",
+      "lab5.x_words_you_miss_in_context_more_t": "{n} words you miss in context more than you get right",
+      "lab5.x_word_you_miss_in_context_more_th": "{n} word you miss in context more than you get right",
+      "lab5.x_recalled_words_you_have_never_pr": "{n} recalled words you have never produced",
+      "lab5.x_recalled_word_you_have_never_pro": "{n} recalled word you have never produced",
+      "lab5.recognition_is_not_use_write_a_sen": "Recognition is not use. Write a sentence for: {w}",
+      "lab5.practise_x": "Practise \"{w}\"",
+      "lab5.practise_x_2": "Practise {w}",
+
+      // Adaptive Coach
+      "coach5.mixed_x": "Mixed ({n})",
+      "coach5.no_reviewed_words_yet_review_a_few": "No reviewed words yet. Review a few words in the Lab and an estimated recall forecast will appear.",
+      "coach5.a_word_counts_as_evidence_backed_a": "A word counts as evidence-backed after 3 of: stable recall, correct use in context, correct meaning in drills, and your own sentence.",
+      "coach5.retention_forecast_review_priority": "Retention forecast & review priority",
+      "coach5.x_evidence_backed_x_building_x_thi": "{a} evidence-backed · {b} building · {c} thin (of {n} words)",
+      "coach5.evidence_backed": "evidence-backed ·",
+      "coach5.building": "building ·",
+      "coach5.thin_of_x_words": "thin (of {n} words)",
+      "coach5.generate_words_in_the_vocabulary_h": "Generate words in the Vocabulary Hub and add them to the Lab.",
+      "coach5.difficulty_rises_after_two_correct": "Difficulty rises after two correct answers in a row and eases after a miss. Words you are weakest on come up more often.",
+      "coach5.computed_from_your_own_practice_es": "Computed from your own practice. Estimates are labelled; nothing here changes your Lab data or review schedule.",
+      "coach5.no_clear_weak_point_yet_these_chec": "No clear weak point yet. These checks need about 6+ answers per skill in two consecutive 14-day periods, 30+ answers across sessions, or 3+ words per level or word type.",
+      "coach5.current_levels_meaning_x_5_colloca": "Current levels — meaning: {a}/5 · collocation: {b}/5",
+      "coach5.due_now": "due now",
+      "coach5.misses_in_context": "misses in context",
+      "coach5.overdue_x_d_misses_in_context": "overdue {n} d · misses in context",
+      "coach5.overdue_x_d": "overdue {n} d",
+      "coach5.open_review": "Open review",
+      "coach5.write_sentences": "Write sentences",
+      "coach5.estimated_recall_now_from_the_time": "Estimated recall now, from the time since your last review and the current interval. It is a model, not a test.",
+      "coach5.x_due_suggested_session_x_words_ab": "{n} due · suggested session: {m} words (about {k} min), highest forgetting risk first.",
+      "coach5.due_suggested_session": "due · suggested session:",
+      "coach5.words_about_x_min_highest_forgetti": "words (about {n} min), highest forgetting risk first.",
+      "coach5.estimated_recall_for_x_is_x_x": "Estimated recall for \"{w}\" is {n}% ({v}).",
+      "coach5.marked_consolidated_by_the_schedul": "Marked consolidated by the schedule but never used in your own sentence: {w}.",
+      "coach5.x_word_is_scheduled_as_consolidate": "{n} word is scheduled as consolidated without any production: {w}.",
+      "coach5.x_words_are_scheduled_as_consolida": "{n} words are scheduled as consolidated without any production: {w}.",
+      "coach5.word_is_scheduled_as_consolidated_": "word is scheduled as consolidated without any production: {w}.",
+      "coach5.words_are_scheduled_as_consolidate": "words are scheduled as consolidated without any production: {w}.",
+      "coach5.review_x_at_risk_words_first": "⟳ Review {n} at-risk words first",
+      "coach5.review_x_at_risk_word_first": "⟳ Review {n} at-risk word first",
+      "coach5.prove_x_word_by_using_them": "✎ Prove {n} word by using them",
+      "coach5.prove_x_words_by_using_them": "✎ Prove {n} words by using them",
+      "coach5.x_accuracy_is_slipping": "{w} accuracy is slipping",
+      "coach5.last_14_days_x_x_answers_vs_x_in_t": "Last 14 days: {n}% ({m} answers) vs {a}% in the 14 days before ({b}).",
+      "coach5.accuracy_drops_in_long_sessions": "Accuracy drops in long sessions",
+      "coach5.first_15_answers_of_a_day_x_after_": "First 15 answers of a day: {n}%; after that: {m}%. Shorter sessions should help.",
+      "coach5.you_answer_best_in_the_x": "You answer best in the {w}",
+      "coach5.x_x_x_answers_vs_x_x_x_schedule_ha": "{w}: {n}% ({m} answers) vs {v}: {a}% ({b}). Schedule hard review for the {u}.",
+      "coach5.x_vocabulary_lags_behind": "{w} vocabulary lags behind",
+      "coach5.average_mastery_x_across_x_words_a": "Average mastery {n}% across {m} words, against {a}% overall.",
+      "coach5.your_xs_are_weaker": "Your {w}s are weaker",
+      "coach5.average_mastery_x_across_x_xs_agai": "Average mastery {n}% across {m} {w}s, against {a}% overall.",
+
+      // Adaptive Coach: drills
+      "coachdrill.question_x_of_x_x_difficulty_x_x": "Question {n} of {m} · {w} · difficulty {a}/{b}",
+      "coachdrill.what_does_x_x_mean": "What does {w} ({v}) mean?",
+      "coachdrill.what_does_x_mean": "What does {w} mean?",
+      "coachdrill.what_does": "What does",
+      "coachdrill.mean": "mean?",
+      "coachdrill.complete_the_collocation_x": "Complete the collocation: {w}",
+      "coachdrill.complete_the_collocation": "Complete the collocation:",
+      "coachdrill.correct_difficulty_up": "Correct. Difficulty up.",
+      "coachdrill.correct_difficulty_eased": "Correct. Difficulty eased.",
+      "coachdrill.correct": "Correct.",
+      "coachdrill.not_quite_correct_meaning_of_x_x_d": "Not quite. Correct meaning of {w}: {v} Difficulty eased.",
+      "coachdrill.not_quite_correct_meaning_of_x_x": "Not quite. Correct meaning of {w}: {v}",
+      "coachdrill.not_quite_correct_x_difficulty_eas": "Not quite. Correct: {w} Difficulty eased.",
+      "coachdrill.not_quite_correct_x": "Not quite. Correct: {w}",
+      "coachdrill.not_quite": "Not quite.",
+      "coachdrill.drill_complete_x_x_correct": "Drill complete: {n} / {m} correct",
+      "coachdrill.last_x_drill_answers_x_correct_x": "Last {n} drill answers: {m}% correct. {w}",
+      "coachdrill.drills_will_get_harder_automatical": "Drills will get harder automatically.",
+      "coachdrill.drills_will_use_easier_options_unt": "Drills will use easier options until you are steadier.",
+      "coachdrill.difficulty_adapts_after_every_answ": "Difficulty adapts after every answer.",
+      "coachdrill.meaning_level_x_collocation_level_": "Meaning level {n} · collocation level {m} (1–5). Your next drill starts at these levels.",
+      "coachdrill.consolidate_before_moving_up": "◎ Consolidate before moving up",
+      "coachdrill.you_are_in_the_learning_zone": "You are in the learning zone",
+      "coachdrill.start_adaptive_drill": "Start adaptive drill",
+      "coachdrill.another_drill": "Another drill",
+      "coachdrill.see_result": "See result",
+      "coachdrill.next": "Next",
+      "coachdrill.add_at_least_4_words_with_meanings": "Add at least 4 words with meanings to your Learning Lab to unlock adaptive drills.",
+      "coachdrill.not_enough_varied_material_yet_for": "Not enough varied material yet for this drill. Add more words with collocations.",
+      "coachdrill.you_mixed_these_up_in_drills": "You mixed these up in drills:",
+
+      // Progress dashboard
+      "prog5.strongest_skill_x_x_weakest_x_x": "Strongest skill: {w} ({n}%). Weakest: {v} ({m}%).",
+      "prog5.you_practise_most_on_x": "You practise most on {w}.",
+      "prog5.x_word_is_due_for_review_right_now": "{n} word is due for review right now.",
+      "prog5.x_words_are_due_for_review_right_n": "{n} words are due for review right now.",
+      "prog5.lowest_average_mastery_is_at_x_x_a": "Lowest average mastery is at {w} ({n}%) — a good level to revisit.",
+      "prog5.grammar_items_overall_x_correct_x_": "Grammar items overall: {n} correct, {m} incorrect.",
+      "prog5.based_on_the_latest_x_outputs": "Based on the latest {n} outputs.",
+      "prog5.x_of_x_practice_answers_today": "{n} of {m} practice answers today",
+      "prog5.x_day": "{n}/day",
+      "prog5.x_days": "{n} days",
+      "prog5.x_lapses_x_misses": "{n} lapses · {m} misses",
+      "prog5.x_lapses_x_miss": "{n} lapses · {m} miss",
+      "prog5.x_lapse_x_misses": "{n} lapse · {m} misses",
+      "prog5.x_lapse_x_miss": "{n} lapse · {m} miss",
+      "prog5.x_lapses": "{n} lapses",
+      "prog5.x_lapse": "{n} lapse",
+      "prog5.x_misses": "{n} misses",
+      "prog5.x_miss": "{n} miss",
+      "prog5.no_saved_outputs_yet_save_a_result": "No saved outputs yet. Save a result with the",
+      "prog5.button_to_see_stats_here": "button to see stats here.",
+      "prog5.no_learning_lab_practice_recorded_": "No Learning Lab practice recorded in this browser yet. Add words from the Vocabulary Hub and practise in the Lab — your progress will appear here automatically.",
+
+      // Dictionary+
+      "dictp.find_meaning": "Find meaning",
+      "dictp.best_match_meaning_x": "Best match: meaning {n}",
+      "dictp.closest_meaning_x_but_meaning_x_is": "Closest: meaning {n}, but meaning {m} is also possible.",
+      "dictp.add_a_word_that_goes_with_it_for_e": "Add a word that goes with it (for example an object, a preposition or a topic word) and try again.",
+      "dictp.no_word_building_pattern_is_attest": "No word-building pattern is attested in this word's family.",
+
+      // Nested terms (used only inside patterns)
+      "nest.recall": "Recall",
+      "nest.context": "Context",
+      "nest.grammar": "Grammar",
+      "nest.production": "Production",
+      "nest.sundays": "Sundays",
+      "nest.mondays": "Mondays",
+      "nest.tuesdays": "Tuesdays",
+      "nest.wednesdays": "Wednesdays",
+      "nest.thursdays": "Thursdays",
+      "nest.fridays": "Fridays",
+      "nest.saturdays": "Saturdays",
+      "nest.morning": "morning",
+      "nest.afternoon": "afternoon",
+      "nest.evening": "evening",
+      "nest.night": "night",
+      "nest.noun": "noun",
+      "nest.verb": "verb",
+      "nest.adjective": "adjective",
+      "nest.adverb": "adverb",
+      "nest.phrase": "phrase",
+
+      // Progress dashboard
+      "prog5.you_are_in_the_learning_zone": "◎ You are in the learning zone",
+      "prog5.x_x_words": "{w} · {n} words",
+      "prog5.x_x_word": "{w} · {n} word",
+      "prog5.x_answers_on_x_active_days_in_this": "{n} answers on {m} active days in this period.",
+      "prog5.x_answer_on_x_active_days_in_this_": "{n} answer on {m} active days in this period.",
+      "prog5.practice_answers_per_day_last_30_d": "Practice answers per day, last 30 days",
+      "prog5.cloze_context": "Cloze (context)",
+      "prog5.today_x": "Today: {n}",
+      "prog5.these_x_words_are_in_your_learning": "These {n} words are in your Learning Lab.",
+      "prog5.these_x_word_are_in_your_learning_": "These {n} word are in your Learning Lab.",
+
+      // Adaptive Coach
+      "coach5.retention_falling": "retention falling",
+      "coach5.forgotten_x": "forgotten {n}×",
+
+      // Learning Lab: dynamic text
+      "lab5.you_re_caught_up": "You're caught up.",
+      "lab5.your_next_word_is_due_in_x_min_you": "Your next word is due in {n} min. You can still review ahead — ratings schedule words exactly as usual.",
+      "lab5.your_next_word_is_due_in_x_h_you_c": "Your next word is due in {n} h. You can still review ahead — ratings schedule words exactly as usual.",
+      "lab5.your_next_word_is_due_in_x_d_you_c": "Your next word is due in {n} d. You can still review ahead — ratings schedule words exactly as usual.",
+      "lab5.automatic_checks_cover_form_only_c": "Automatic checks cover form only. Compare the meaning and grammar with the model, then be honest:",
+      "lab5.focus_x": "Focus: {w}",
+      "lab5.uses_x_any_form": "Uses \"{w}\" (any form)",
+      "lab5.reads_as_a_full_sentence_6_words_c": "Reads as a full sentence: 6+ words, capital letter, final punctuation",
+      "lab5.original_not_a_copy_of_the_example": "Original — not a copy of the example",
+      "lab5.none_of_your_saved_words_has_an_ex": "None of your saved words has an example sentence that contains the word, so context practice is not possible yet. Add a new set from the Vocabulary Hub.",
+      "lab5.the_word_is_x": "The word is {w}.",
+      "lab5.the_word_is": "The word is",
+      "lab5.write_one_original_sentence_using_": "Write one original sentence using {w}.",
+      "lab5.write_one_original_sentence_using": "Write one original sentence using",
+      "lab5.same_set": "same set",
+      "lab5.niron_lab": "NIRON LAB",
+      "lab5.the_word_is_x_2": "The word is {w}",
+      "lab5.write_one_original_sentence_using__2": "Write one original sentence using {w}",
     },
     fa: {
       // Navbar
@@ -1406,6 +1603,203 @@
       "lab.your_lab_is_empty_generate_a_set_i": "آزمایشگاه شما خالی است. در مرکز واژگان یک مجموعه تولید کنید، آن را به آزمایشگاه خود اضافه کنید تا این پنل پیشرفت شما را دنبال کند.",
       "lab.accepted": "پذیرفته‌شده:",
       "lab.active_session": "● نشست فعال",
+
+      // Page title and description
+      "meta.niron_adaptive_language_intelligen": "NIRON — سامانهٔ هوش زبانی تطبیقی",
+      "meta.adaptive_language_intelligence_sys": "سامانهٔ هوش زبانی تطبیقی برای یادگیری انگلیسی — تشخیص سطح CEFR، واژگان، دستور زبان و آمادگی آیلتس با قدرت هوش مصنوعی.",
+
+      // Confirmation dialogs
+      "dlg.delete_all_learning_lab_data_on_th": "همهٔ داده‌های آزمایشگاه یادگیری از این دستگاه حذف شود؟ اگر ممکن است به آن‌ها نیاز داشته باشید، ابتدا یک نسخهٔ پشتیبان بگیرید.",
+      "dlg.replace_the_learning_lab_data_on_t": "داده‌های آزمایشگاه یادگیری این دستگاه با این نسخهٔ پشتیبان ({n} واژه) جایگزین شود؟",
+
+      // Learning Lab: dynamic text
+      "lab5.build_your_deck": "مجموعهٔ خود را بسازید",
+      "lab5.generate_a_set_in_the_vocabulary_h": "در مرکز واژگان یک مجموعه تولید کنید، سپس آن را به آزمایشگاه خود اضافه کنید.",
+      "lab5.generate_a_vocabulary_set_in_the_v": "در مرکز واژگان یک مجموعهٔ واژگان تولید کنید و «افزودن به آزمایشگاه یادگیری» را بزنید. واژه‌های شما اینجا، همراه با زمان‌بندی مرور، نمایش داده می‌شوند.",
+      "lab5.the_network_needs_at_least_3_words": "شبکه دست‌کم به 3 واژه نیاز دارد. برای دیدن ارتباط آن‌ها، از مرکز واژگان یک مجموعه اضافه کنید.",
+      "lab5.you_missed_this_one_last_time": "دفعهٔ پیش این را اشتباه کردید.",
+      "lab5.shared_collocation_term_x": "هم‌آیی مشترک: {w}",
+      "lab5.production": "تولید",
+      "lab5.collocation": "هم‌آیی",
+      "lab5.spaced_review": "مرور فاصله‌دار",
+      "lab5.weakest_link_x_x_strongest_x_x": "ضعیف‌ترین حلقه: {w} ({n}%). قوی‌ترین: {v} ({m}%).",
+      "lab5.strongest_x_x": "قوی‌ترین: {w} ({n}%).",
+      "lab5.weakest_link_x_x": "ضعیف‌ترین حلقه: {w} ({n}%).",
+      "lab5.x_x_accuracy": "{w} — دقت {n}%",
+      "lab5.x_made_x": "{w} — {n} بار تکرار شده",
+      "lab5.below_60_over_x_attempts": "کمتر از 60% در {n} تلاش.",
+      "lab5.x_words_you_miss_in_context_more_t": "{n} واژه که در بافت بیشتر اشتباه می‌کنید تا درست",
+      "lab5.x_word_you_miss_in_context_more_th": "{n} واژه که در بافت بیشتر اشتباه می‌کنید تا درست",
+      "lab5.x_recalled_words_you_have_never_pr": "{n} واژهٔ یادآوری‌شده که هرگز تولیدشان نکرده‌اید",
+      "lab5.x_recalled_word_you_have_never_pro": "{n} واژهٔ یادآوری‌شده که هرگز تولیدش نکرده‌اید",
+      "lab5.recognition_is_not_use_write_a_sen": "شناخت یعنی کاربرد نیست. برای این‌ها جمله بنویسید: {w}",
+      "lab5.practise_x": "تمرین «{w}»",
+      "lab5.practise_x_2": "تمرین {w}",
+
+      // Adaptive Coach
+      "coach5.mixed_x": "ترکیبی ({n})",
+      "coach5.no_reviewed_words_yet_review_a_few": "هنوز واژه‌ای مرور نشده است. چند واژه را در آزمایشگاه مرور کنید تا پیش‌بینی تخمینی یادآوری نمایش داده شود.",
+      "coach5.a_word_counts_as_evidence_backed_a": "یک واژه وقتی «شواهدمحور» حساب می‌شود که 3 مورد از این‌ها را داشته باشد: یادآوری پایدار، کاربرد درست در بافت، معنی درست در تمرین‌ها و جملهٔ خودتان.",
+      "coach5.retention_forecast_review_priority": "پیش‌بینی ماندگاری و اولویت مرور",
+      "coach5.x_evidence_backed_x_building_x_thi": "<b>{a}</b> شواهدمحور · <b>{b}</b> در حال شکل‌گیری · <b>{c}</b> ناکافی (از {n} واژه)",
+      "coach5.evidence_backed": "شواهدمحور ·",
+      "coach5.building": "در حال شکل‌گیری ·",
+      "coach5.thin_of_x_words": "ناکافی (از {n} واژه)",
+      "coach5.generate_words_in_the_vocabulary_h": "در مرکز واژگان واژه تولید کنید و آن‌ها را به آزمایشگاه اضافه کنید.",
+      "coach5.difficulty_rises_after_two_correct": "سطح دشواری پس از دو پاسخ درست پیاپی بالا می‌رود و پس از یک اشتباه کم می‌شود. واژه‌هایی که در آن‌ها ضعیف‌ترید بیشتر می‌آیند.",
+      "coach5.computed_from_your_own_practice_es": "از تمرین خودتان محاسبه شده است. برآوردها برچسب دارند؛ هیچ‌چیز در اینجا داده‌های آزمایشگاه یا زمان‌بندی مرور شما را تغییر نمی‌دهد.",
+      "coach5.no_clear_weak_point_yet_these_chec": "هنوز نقطهٔ ضعف روشنی دیده نمی‌شود. این بررسی‌ها به حدود 6+ پاسخ برای هر مهارت در دو دورهٔ 14 روزهٔ پیاپی، 30+ پاسخ در طول جلسه‌ها، یا 3+ واژه برای هر سطح یا نوع واژه نیاز دارند.",
+      "coach5.current_levels_meaning_x_5_colloca": "سطح‌های فعلی — معنی: {a}/5 · هم‌آیی: {b}/5",
+      "coach5.due_now": "موعد اکنون",
+      "coach5.misses_in_context": "اشتباه در بافت",
+      "coach5.overdue_x_d_misses_in_context": "{n} روز معوقه · اشتباه در بافت",
+      "coach5.overdue_x_d": "{n} روز معوقه",
+      "coach5.open_review": "باز کردن مرور",
+      "coach5.write_sentences": "نوشتن جمله",
+      "coach5.estimated_recall_now_from_the_time": "یادآوری تخمینی در حال حاضر، بر پایهٔ زمان گذشته از آخرین مرور و فاصلهٔ فعلی. این یک مدل است، نه یک آزمون.",
+      "coach5.x_due_suggested_session_x_words_ab": "{n} مورد موعددار · جلسهٔ پیشنهادی: {m} واژه (حدود {k} دقیقه)، با بیشترین خطر فراموشی در ابتدا.",
+      "coach5.due_suggested_session": "موعددار · جلسهٔ پیشنهادی:",
+      "coach5.words_about_x_min_highest_forgetti": "واژه (حدود {n} دقیقه)، با بیشترین خطر فراموشی در ابتدا.",
+      "coach5.estimated_recall_for_x_is_x_x": "یادآوری تخمینی برای «{w}» برابر {n}% است ({v}).",
+      "coach5.marked_consolidated_by_the_schedul": "طبق زمان‌بندی تثبیت‌شده علامت خورده اما هرگز در جملهٔ خودتان به کار نرفته است: {w}.",
+      "coach5.x_word_is_scheduled_as_consolidate": "<b>{n}</b> واژه بدون هیچ تولیدی «تثبیت‌شده» زمان‌بندی شده است: {w}.",
+      "coach5.x_words_are_scheduled_as_consolida": "<b>{n}</b> واژه بدون هیچ تولیدی «تثبیت‌شده» زمان‌بندی شده‌اند: {w}.",
+      "coach5.word_is_scheduled_as_consolidated_": "واژه بدون هیچ تولیدی «تثبیت‌شده» زمان‌بندی شده است: {w}.",
+      "coach5.words_are_scheduled_as_consolidate": "واژه بدون هیچ تولیدی «تثبیت‌شده» زمان‌بندی شده‌اند: {w}.",
+      "coach5.review_x_at_risk_words_first": "⟳ ابتدا {n} واژهٔ در معرض خطر را مرور کنید",
+      "coach5.review_x_at_risk_word_first": "⟳ ابتدا {n} واژهٔ در معرض خطر را مرور کنید",
+      "coach5.prove_x_word_by_using_them": "✎ {n} واژه را با به‌کار بردن اثبات کنید",
+      "coach5.prove_x_words_by_using_them": "✎ {n} واژه را با به‌کار بردن اثبات کنید",
+      "coach5.x_accuracy_is_slipping": "دقت {w} در حال افت است",
+      "coach5.last_14_days_x_x_answers_vs_x_in_t": "14 روز گذشته: {n}% ({m} پاسخ) در برابر {a}% در 14 روز پیش از آن ({b}).",
+      "coach5.accuracy_drops_in_long_sessions": "دقت در جلسه‌های طولانی کاهش می‌یابد",
+      "coach5.first_15_answers_of_a_day_x_after_": "15 پاسخ اول هر روز: {n}%؛ پس از آن: {m}%. جلسه‌های کوتاه‌تر کمک می‌کنند.",
+      "coach5.you_answer_best_in_the_x": "بهترین پاسخ‌های شما در {w} است",
+      "coach5.x_x_x_answers_vs_x_x_x_schedule_ha": "{w}: {n}% ({m} پاسخ) در برابر {v}: {a}% ({b}). مرور سخت را برای {u} برنامه‌ریزی کنید.",
+      "coach5.x_vocabulary_lags_behind": "واژگان سطح {w} عقب مانده است",
+      "coach5.average_mastery_x_across_x_words_a": "میانگین تسلط {n}% در {m} واژه، در برابر {a}% در مجموع.",
+      "coach5.your_xs_are_weaker": "تسلط شما بر {w} ضعیف‌تر است",
+      "coach5.average_mastery_x_across_x_xs_agai": "میانگین تسلط {n}% در دستهٔ {w} ({m} واژه)، در برابر {a}% در مجموع.",
+
+      // Adaptive Coach: drills
+      "coachdrill.question_x_of_x_x_difficulty_x_x": "سؤال {n} از {m} · {w} · دشواری {a}/{b}",
+      "coachdrill.what_does_x_x_mean": "<b>{w}</b> ({v}) به چه معنی است؟",
+      "coachdrill.what_does_x_mean": "<b>{w}</b> به چه معنی است؟",
+      "coachdrill.what_does": "معنی",
+      "coachdrill.mean": "چیست؟",
+      "coachdrill.complete_the_collocation_x": "هم‌آیی را کامل کنید: <b>{w}</b>",
+      "coachdrill.complete_the_collocation": "هم‌آیی را کامل کنید:",
+      "coachdrill.correct_difficulty_up": "درست. دشواری بالا رفت.",
+      "coachdrill.correct_difficulty_eased": "درست. دشواری کم شد.",
+      "coachdrill.correct": "درست.",
+      "coachdrill.not_quite_correct_meaning_of_x_x_d": "کاملاً درست نیست. معنی درست {w}: {v} دشواری کم شد.",
+      "coachdrill.not_quite_correct_meaning_of_x_x": "کاملاً درست نیست. معنی درست {w}: {v}",
+      "coachdrill.not_quite_correct_x_difficulty_eas": "کاملاً درست نیست. پاسخ درست: {w} دشواری کم شد.",
+      "coachdrill.not_quite_correct_x": "کاملاً درست نیست. پاسخ درست: {w}",
+      "coachdrill.not_quite": "کاملاً درست نیست.",
+      "coachdrill.drill_complete_x_x_correct": "تمرین کامل شد: {n} / {m} درست",
+      "coachdrill.last_x_drill_answers_x_correct_x": "{n} پاسخ آخر تمرین: {m}% درست. {w}",
+      "coachdrill.drills_will_get_harder_automatical": "تمرین‌ها به‌طور خودکار سخت‌تر می‌شوند.",
+      "coachdrill.drills_will_use_easier_options_unt": "تا زمانی که پایدارتر شوید، تمرین‌ها از گزینه‌های آسان‌تر استفاده می‌کنند.",
+      "coachdrill.difficulty_adapts_after_every_answ": "دشواری پس از هر پاسخ تنظیم می‌شود.",
+      "coachdrill.meaning_level_x_collocation_level_": "سطح معنی {n} · سطح هم‌آیی {m} (1–5). تمرین بعدی شما از همین سطح‌ها شروع می‌شود.",
+      "coachdrill.consolidate_before_moving_up": "◎ پیش از ارتقا، تثبیت کنید",
+      "coachdrill.you_are_in_the_learning_zone": "شما در منطقهٔ یادگیری هستید",
+      "coachdrill.start_adaptive_drill": "شروع تمرین تطبیقی",
+      "coachdrill.another_drill": "یک تمرین دیگر",
+      "coachdrill.see_result": "دیدن نتیجه",
+      "coachdrill.next": "بعدی",
+      "coachdrill.add_at_least_4_words_with_meanings": "برای باز شدن تمرین‌های تطبیقی، دست‌کم 4 واژهٔ دارای معنی به آزمایشگاه یادگیری خود اضافه کنید.",
+      "coachdrill.not_enough_varied_material_yet_for": "هنوز برای این تمرین مواد متنوع کافی نیست. واژه‌های بیشتری همراه با هم‌آیی اضافه کنید.",
+      "coachdrill.you_mixed_these_up_in_drills": "این‌ها را در تمرین‌ها با هم اشتباه گرفتید:",
+
+      // Progress dashboard
+      "prog5.strongest_skill_x_x_weakest_x_x": "قوی‌ترین مهارت: <b>{w}</b> ({n}%). ضعیف‌ترین: <b>{v}</b> ({m}%).",
+      "prog5.you_practise_most_on_x": "بیشترین تمرین شما در <b>{w}</b> است.",
+      "prog5.x_word_is_due_for_review_right_now": "<b>{n}</b> واژه همین الان موعد مرور دارد.",
+      "prog5.x_words_are_due_for_review_right_n": "<b>{n}</b> واژه همین الان موعد مرور دارند.",
+      "prog5.lowest_average_mastery_is_at_x_x_a": "کمترین میانگین تسلط در سطح <b>{w}</b> ({n}%) است — سطح خوبی برای مرور دوباره.",
+      "prog5.grammar_items_overall_x_correct_x_": "آیتم‌های دستوری در مجموع: {n} درست، {m} نادرست.",
+      "prog5.based_on_the_latest_x_outputs": "بر پایهٔ {n} خروجی اخیر.",
+      "prog5.x_of_x_practice_answers_today": "پاسخ‌های تمرینی امروز: {n} از {m}",
+      "prog5.x_day": "{n}/روز",
+      "prog5.x_days": "{n} روز",
+      "prog5.x_lapses_x_misses": "{n} فراموشی · {m} اشتباه",
+      "prog5.x_lapses_x_miss": "{n} فراموشی · {m} اشتباه",
+      "prog5.x_lapse_x_misses": "{n} فراموشی · {m} اشتباه",
+      "prog5.x_lapse_x_miss": "{n} فراموشی · {m} اشتباه",
+      "prog5.x_lapses": "{n} فراموشی",
+      "prog5.x_lapse": "{n} فراموشی",
+      "prog5.x_misses": "{n} اشتباه",
+      "prog5.x_miss": "{n} اشتباه",
+      "prog5.no_saved_outputs_yet_save_a_result": "هنوز خروجی ذخیره‌شده‌ای نیست. یک نتیجه را با دکمهٔ",
+      "prog5.button_to_see_stats_here": "ذخیره کنید تا آمار اینجا نمایش داده شود.",
+      "prog5.no_learning_lab_practice_recorded_": "هنوز هیچ تمرین آزمایشگاه یادگیری در این مرورگر ثبت نشده است. از مرکز واژگان واژه اضافه کنید و در آزمایشگاه تمرین کنید — پیشرفت شما به‌طور خودکار اینجا نمایش داده می‌شود.",
+
+      // Dictionary+
+      "dictp.find_meaning": "یافتن معنی",
+      "dictp.best_match_meaning_x": "بهترین تطبیق: معنی {n}",
+      "dictp.closest_meaning_x_but_meaning_x_is": "نزدیک‌ترین: معنی {n}، اما معنی {m} هم ممکن است.",
+      "dictp.add_a_word_that_goes_with_it_for_e": "واژه‌ای که با آن همراه می‌شود (مثلاً مفعول، حرف اضافه یا یک واژهٔ موضوعی) اضافه کنید و دوباره تلاش کنید.",
+      "dictp.no_word_building_pattern_is_attest": "هیچ الگوی واژه‌سازی‌ای در خانوادهٔ این واژه یافت نشد.",
+
+      // Nested terms (used only inside patterns)
+      "nest.recall": "یادآوری",
+      "nest.context": "بافت",
+      "nest.grammar": "دستور زبان",
+      "nest.production": "تولید",
+      "nest.sundays": "یکشنبه‌ها",
+      "nest.mondays": "دوشنبه‌ها",
+      "nest.tuesdays": "سه‌شنبه‌ها",
+      "nest.wednesdays": "چهارشنبه‌ها",
+      "nest.thursdays": "پنجشنبه‌ها",
+      "nest.fridays": "جمعه‌ها",
+      "nest.saturdays": "شنبه‌ها",
+      "nest.morning": "صبح",
+      "nest.afternoon": "بعدازظهر",
+      "nest.evening": "عصر",
+      "nest.night": "شب",
+      "nest.noun": "اسم‌ها",
+      "nest.verb": "فعل‌ها",
+      "nest.adjective": "صفت‌ها",
+      "nest.adverb": "قید‌ها",
+      "nest.phrase": "عبارت‌ها",
+
+      // Progress dashboard
+      "prog5.you_are_in_the_learning_zone": "◎ شما در منطقهٔ یادگیری هستید",
+      "prog5.x_x_words": "{w} · {n} واژه",
+      "prog5.x_x_word": "{w} · {n} واژه",
+      "prog5.x_answers_on_x_active_days_in_this": "{n} پاسخ در {m} روز فعال در این دوره.",
+      "prog5.x_answer_on_x_active_days_in_this_": "{n} پاسخ در {m} روز فعال در این دوره.",
+      "prog5.practice_answers_per_day_last_30_d": "پاسخ‌های تمرینی در هر روز، 30 روز گذشته",
+      "prog5.cloze_context": "پر کردن جای خالی (بافت)",
+      "prog5.today_x": "امروز: {n}",
+      "prog5.these_x_words_are_in_your_learning": "این {n} واژه در آزمایشگاه یادگیری شما هستند.",
+      "prog5.these_x_word_are_in_your_learning_": "این {n} واژه در آزمایشگاه یادگیری شما هستند.",
+
+      // Adaptive Coach
+      "coach5.retention_falling": "ماندگاری در حال کاهش",
+      "coach5.forgotten_x": "{n} بار فراموش شده",
+
+      // Learning Lab: dynamic text
+      "lab5.you_re_caught_up": "همه‌چیز <em>به‌روز است.</em>",
+      "lab5.your_next_word_is_due_in_x_min_you": "واژهٔ بعدی شما {n} دقیقهٔ دیگر موعد دارد. هنوز می‌توانید پیشاپیش مرور کنید — امتیازدهی‌ها واژه‌ها را دقیقاً مثل همیشه زمان‌بندی می‌کنند.",
+      "lab5.your_next_word_is_due_in_x_h_you_c": "واژهٔ بعدی شما {n} ساعت دیگر موعد دارد. هنوز می‌توانید پیشاپیش مرور کنید — امتیازدهی‌ها واژه‌ها را دقیقاً مثل همیشه زمان‌بندی می‌کنند.",
+      "lab5.your_next_word_is_due_in_x_d_you_c": "واژهٔ بعدی شما {n} روز دیگر موعد دارد. هنوز می‌توانید پیشاپیش مرور کنید — امتیازدهی‌ها واژه‌ها را دقیقاً مثل همیشه زمان‌بندی می‌کنند.",
+      "lab5.automatic_checks_cover_form_only_c": "بررسی‌های خودکار فقط شکل جمله را می‌سنجند. برای مقایسهٔ معنی و دستور زبان، جملهٔ الگو را ببینید و سپس صادقانه قضاوت کنید:",
+      "lab5.focus_x": "تمرکز: {w}",
+      "lab5.uses_x_any_form": "از «{w}» استفاده می‌کند (به هر شکل)",
+      "lab5.reads_as_a_full_sentence_6_words_c": "مانند یک جملهٔ کامل است: 6+ واژه، حرف بزرگ، نقطهٔ پایانی",
+      "lab5.original_not_a_copy_of_the_example": "اصیل — کپی مثال نیست",
+      "lab5.none_of_your_saved_words_has_an_ex": "هیچ‌یک از واژه‌های ذخیره‌شدهٔ شما جملهٔ نمونه‌ای ندارد که خود واژه را در بر بگیرد، پس تمرین در بافت هنوز ممکن نیست. از مرکز واژگان یک مجموعهٔ جدید اضافه کنید.",
+      "lab5.the_word_is_x": "واژه <b>{w}</b> است.",
+      "lab5.the_word_is": "واژه این است:",
+      "lab5.write_one_original_sentence_using_": "با <b>{w}</b> یک جملهٔ اصیل بنویسید.",
+      "lab5.write_one_original_sentence_using": "با این واژه یک جملهٔ اصیل بنویسید:",
+      "lab5.same_set": "همان مجموعه",
+      "lab5.niron_lab": "آزمایشگاه NIRON",
+      "lab5.the_word_is_x_2": "واژه این است: {w}",
+      "lab5.write_one_original_sentence_using__2": "با {w} یک جملهٔ اصیل بنویسید",
     },
     tr: {
       // Navbar
@@ -1665,7 +2059,7 @@
       "home.register": "Üslup Düzeyi",
       "home.example_vocabulary_card_static_pre": "Örnek kelime kartı (statik önizleme)",
       "home.from_a_single_word_to_lasting_mast": "TEK BİR KELİMEDEN KALICI USTALIĞA",
-      "home.generation_is_only_the_start_the_l": "Üretim yalnızca başlangıçtır. Öğrenme Laboratuvarı, NIRON'un ürettiklerini size uyum sağlayan pratiğe dönüştürür: planlı hatırlama, bağlam içinde kullanım, dilbilgisi dönüşümü ve sıradaki düzeltilecek şeyin teşhisi.",
+      "home.generation_is_only_the_start_the_l": "Üretim yalnızca başlangıçtır. Öğrenme Laboratuvarı, NIRON'un ürettiklerini size uyum sağlayan pratiğe dönüştürür: planlı hatırlama, bağlam içinde kullanım, dilbilgisi dönüşümü ve sıradaki düzeltilecek şeyin tanısı.",
       "home.generate": "Üret",
       "home.collect": "Topla",
       "home.add_to_your_lab": "Lab'ınıza ekleyin",
@@ -1673,7 +2067,7 @@
       "home.spaced_repetition": "Aralıklı tekrar",
       "home.use": "Kullan",
       "home.context_writing": "Bağlam ve yazma",
-      "home.diagnose": "Teşhis et",
+      "home.diagnose": "Tanıla",
       "home.fix_what_is_weak": "Zayıf yönleri düzeltin",
       "home.adaptive_dashboard_cefr_progress": "Uyarlanabilir panel ve CEFR ilerlemesi",
       "home.a_daily_plan_computed_from_your_ow": "Kendi pratiğinizden hesaplanan günlük plan: nelerin zamanı geldi, nelerin zayıf olduğu ve sıradaki adım, yanıtlarınızdan CEFR kanıtlarıyla.",
@@ -1690,9 +2084,9 @@
       "home.grammar_intelligence_lab": "Dilbilgisi zekâsı laboratuvarı",
       "home.sentence_transformations_across_ei": "B1'den C2'ye sekiz yapıda cümle dönüştürme; her cevabın ardındaki kural ve sık yapılan hatalara geri bildirimle.",
       "home.open_the_lab": "Laboratuvarı aç →",
-      "home.personalised_error_diagnosis": "Kişiselleştirilmiş hata teşhisi",
+      "home.personalised_error_diagnosis": "Kişiselleştirilmiş hata tanısı",
       "home.recurring_error_patterns_difficult": "Tekrarlayan hata kalıpları, zor kelimeler ve en zayıf becerinizi tahmin değil, kendi yanıtlarınızdan bulur.",
-      "home.see_my_diagnosis": "Teşhisimi gör →",
+      "home.see_my_diagnosis": "Tanı sonucumu gör →",
       "home.open_learning_lab": "Öğrenme Laboratuvarı'nı Aç",
       "home.open_learning_lab_2": "Öğrenme Laboratuvarı'nı Aç →",
       "home.generate_words_first": "Önce kelime üretin",
@@ -1820,7 +2214,7 @@
       "jny.available": "Kullanılabilir",
       "jny.open_module": "Modülü aç →",
       "jny.precision_learning_philosophy": "Kesin Öğrenme Felsefesi",
-      "jny.niron_measures_diagnoses_and_targe": "NIRON ölçer, teşhis eder ve hedefler. Girdiniz ne kadar net olursa teşhis o kadar keskin olur.",
+      "jny.niron_measures_diagnoses_and_targe": "NIRON ölçer, tanı koyar ve hedefler. Girdiniz ne kadar net olursa tanı o kadar keskin olur.",
       "jny.be_specific_one_word_or_structure_": "Net olun: her seferinde tek bir kelime veya yapı",
       "jny.set_your_real_cefr_level_for_accur": "Doğru eşleme için gerçek CEFR seviyenizi seçin",
       "jny.use_the_pathway_to_target_gaps_not": "Listeleri ezberlemek yerine boşlukları hedeflemek için yol haritasını kullanın",
@@ -1845,7 +2239,7 @@
       "pal.go_to_learning_lab_section": "Öğrenme Laboratuvarı bölümüne git",
       "pal.open_journey": "Yolculuğu aç",
       "pal.open_vocab_hub": "Kelime Merkezi'ni aç",
-      "pal.lab_review_due_words": "Lab: Vadesi gelen kelimeleri tekrar et",
+      "pal.lab_review_due_words": "Lab: Zamanı gelen kelimeleri tekrar et",
       "pal.lab_vocabulary_network": "Lab: Kelime ağı",
       "pal.lab_grammar_lab": "Lab: Dilbilgisi laboratuvarı",
       "pal.toggle_focus_mode": "Odak modunu aç/kapat",
@@ -1933,8 +2327,8 @@
       "lab.advanced_grammar_intelligence_lab": "Gelişmiş dilbilgisi zekâsı laboratuvarı",
       "lab.your_accuracy": "Doğruluğunuz",
       "lab.start_grammar": "Dilbilgisini başlat",
-      "lab.complete_a_few_grammar_items_revie": "Birkaç dilbilgisi maddesi, tekrar veya bağlam alıştırması tamamlayın; teşhisiniz burada, gerçekten verdiğiniz yanıtlara göre görünecek.",
-      "lab.a_diagnosis_built_only_from_your_o": "Yalnızca kendi yanıtlarınızdan oluşturulan bir teşhis: tekrarlayan dilbilgisi hataları, zor kelimeler ve dili tanıma, hatırlama ve üretme arasındaki denge.",
+      "lab.complete_a_few_grammar_items_revie": "Birkaç dilbilgisi maddesi, tekrar veya bağlam alıştırması tamamlayın; tanı raporunuz burada, gerçekten verdiğiniz yanıtlara göre görünecek.",
+      "lab.a_diagnosis_built_only_from_your_o": "Yalnızca kendi yanıtlarınızdan oluşturulan bir tanı: tekrarlayan dilbilgisi hataları, zor kelimeler ve dili tanıma, hatırlama ve üretme arasındaki denge.",
       "lab.no_evidence_yet": "Henüz kanıt yok",
       "lab.review_words": "Kelimeleri tekrar et",
       "lab.not_quite": "Tam değil",
@@ -1975,7 +2369,7 @@
       "lab.needs_3_answers_each": "Her biri için 3+ yanıt gerekir",
       "lab.practise_more_areas_to_compare_you": "Becerilerinizi karşılaştırmak için daha fazla alanda alıştırma yapın.",
       "lab.recurring_grammar_errors": "Tekrarlayan dilbilgisi hataları",
-      "lab.vocabulary_diagnosis": "Kelime teşhisi",
+      "lab.vocabulary_diagnosis": "Kelime tanısı",
       "lab.no_difficult_words_detected_yet": "Henüz zor kelime tespit edilmedi.",
       "lab.practise_production": "Üretim alıştırması",
       "lab.backup_imported": "Yedek içe aktarıldı.",
@@ -2089,10 +2483,207 @@
       "lab.x_answers": "{n} yanıt",
       "lab.x_answer": "{n} yanıt",
       "lab.go_to_page_x": "{n}. sayfaya git",
-      "lab.diagnoses_your_english_against_cef": "İngilizcenizi CEFR ve IELTS'e göre teşhis eder — kelime ve dilbilgisi kesinliği.",
+      "lab.diagnoses_your_english_against_cef": "İngilizcenizi CEFR ve IELTS'e göre tanı koyar — kelime ve dilbilgisi kesinliği.",
       "lab.your_lab_is_empty_generate_a_set_i": "Lab'ınız boş. Kelime Merkezi'nde bir set üretin, Lab'ınıza ekleyin; bu panel ilerlemenizi takip edecek.",
       "lab.accepted": "Kabul edildi:",
       "lab.active_session": "● Etkin Oturum",
+
+      // Page title and description
+      "meta.niron_adaptive_language_intelligen": "NIRON — Uyarlanabilir Dil Zekâsı Sistemi",
+      "meta.adaptive_language_intelligence_sys": "İngilizce öğrenimi için Uyarlanabilir Dil Zekâsı Sistemi — yapay zekâ destekli CEFR tanısı, kelime, dilbilgisi ve IELTS hazırlığı.",
+
+      // Confirmation dialogs
+      "dlg.delete_all_learning_lab_data_on_th": "Bu cihazdaki tüm Öğrenme Laboratuvarı verileri silinsin mi? İhtiyacınız olabilirse önce bir yedek dışa aktarın.",
+      "dlg.replace_the_learning_lab_data_on_t": "Bu cihazdaki Öğrenme Laboratuvarı verileri bu yedekle ({n} kelime) değiştirilsin mi?",
+
+      // Learning Lab: dynamic text
+      "lab5.build_your_deck": "Destenizi oluşturun",
+      "lab5.generate_a_set_in_the_vocabulary_h": "Kelime Merkezi'nde bir set üretin, sonra Lab'ınıza ekleyin.",
+      "lab5.generate_a_vocabulary_set_in_the_v": "Kelime Merkezi'nde bir kelime seti üretin ve \"Öğrenme Laboratuvarı'na ekle\"ye basın. Kelimeleriniz tekrar planıyla birlikte burada görünecek.",
+      "lab5.the_network_needs_at_least_3_words": "Ağ için en az 3 kelime gerekir. Nasıl bağlandıklarını görmek için Kelime Merkezi'nden bir set ekleyin.",
+      "lab5.you_missed_this_one_last_time": "Bunu geçen sefer kaçırdınız.",
+      "lab5.shared_collocation_term_x": "ortak eşdizimlilik terimi: {w}",
+      "lab5.production": "Üretim",
+      "lab5.collocation": "Eşdizimlilik",
+      "lab5.spaced_review": "Aralıklı tekrar",
+      "lab5.weakest_link_x_x_strongest_x_x": "En zayıf halka: {w} (%{n}). En güçlü: {v} (%{m}).",
+      "lab5.strongest_x_x": "En güçlü: {w} (%{n}).",
+      "lab5.weakest_link_x_x": "En zayıf halka: {w} (%{n}).",
+      "lab5.x_x_accuracy": "{w} — %{n} doğruluk",
+      "lab5.x_made_x": "{w} — {n} kez yapıldı",
+      "lab5.below_60_over_x_attempts": "{n} denemede %60'ın altında.",
+      "lab5.x_words_you_miss_in_context_more_t": "Bağlamda doğru yapmaktan çok kaçırdığınız {n} kelime",
+      "lab5.x_word_you_miss_in_context_more_th": "Bağlamda doğru yapmaktan çok kaçırdığınız {n} kelime",
+      "lab5.x_recalled_words_you_have_never_pr": "Hiç üretmediğiniz, hatırlanan {n} kelime",
+      "lab5.x_recalled_word_you_have_never_pro": "Hiç üretmediğiniz, hatırlanan {n} kelime",
+      "lab5.recognition_is_not_use_write_a_sen": "Tanımak kullanmak değildir. Şunlar için cümle yazın: {w}",
+      "lab5.practise_x": "\"{w}\" alıştırması yap",
+      "lab5.practise_x_2": "{w} alıştırması yap",
+
+      // Adaptive Coach
+      "coach5.mixed_x": "Karma ({n})",
+      "coach5.no_reviewed_words_yet_review_a_few": "Henüz tekrar edilen kelime yok. Lab'da birkaç kelimeyi tekrar edin; tahmini hatırlama öngörüsü görünecek.",
+      "coach5.a_word_counts_as_evidence_backed_a": "Bir kelime, şunlardan 3'ü olduğunda kanıta dayalı sayılır: kararlı hatırlama, bağlamda doğru kullanım, alıştırmalarda doğru anlam ve kendi cümleniz.",
+      "coach5.retention_forecast_review_priority": "Akılda kalma tahmini ve tekrar önceliği",
+      "coach5.x_evidence_backed_x_building_x_thi": "<b>{a}</b> kanıta dayalı · <b>{b}</b> gelişen · <b>{c}</b> yetersiz ({n} kelimeden)",
+      "coach5.evidence_backed": "kanıta dayalı ·",
+      "coach5.building": "gelişen ·",
+      "coach5.thin_of_x_words": "yetersiz ({n} kelimeden)",
+      "coach5.generate_words_in_the_vocabulary_h": "Kelime Merkezi'nde kelime üretin ve Lab'a ekleyin.",
+      "coach5.difficulty_rises_after_two_correct": "Zorluk art arda iki doğru yanıttan sonra artar, bir hatadan sonra azalır. En zayıf olduğunuz kelimeler daha sık gelir.",
+      "coach5.computed_from_your_own_practice_es": "Kendi pratiğinizden hesaplanır. Tahminler etiketlidir; burada hiçbir şey Lab verilerinizi veya tekrar planınızı değiştirmez.",
+      "coach5.no_clear_weak_point_yet_these_chec": "Henüz net bir zayıf nokta yok. Bu kontroller için art arda iki 14 günlük dönemde beceri başına yaklaşık 6+ yanıt, oturumlar boyunca 30+ yanıt veya seviye ya da kelime türü başına 3+ kelime gerekir.",
+      "coach5.current_levels_meaning_x_5_colloca": "Mevcut seviyeler — anlam: {a}/5 · eşdizimlilik: {b}/5",
+      "coach5.due_now": "şimdi zamanı gelen",
+      "coach5.misses_in_context": "bağlamda hatalar",
+      "coach5.overdue_x_d_misses_in_context": "{n} gün gecikmiş · bağlamda hatalar",
+      "coach5.overdue_x_d": "{n} gün gecikmiş",
+      "coach5.open_review": "Tekrarı aç",
+      "coach5.write_sentences": "Cümle yaz",
+      "coach5.estimated_recall_now_from_the_time": "Son tekrarınızdan bu yana geçen süreye ve mevcut aralığa göre şu anki tahmini hatırlama. Bu bir modeldir, sınav değil.",
+      "coach5.x_due_suggested_session_x_words_ab": "{n} zamanı gelen · önerilen oturum: {m} kelime (yaklaşık {k} dk), önce unutma riski en yüksek olanlar.",
+      "coach5.due_suggested_session": "zamanı gelen · önerilen oturum:",
+      "coach5.words_about_x_min_highest_forgetti": "kelime (yaklaşık {n} dk), önce unutma riski en yüksek olanlar.",
+      "coach5.estimated_recall_for_x_is_x_x": "\"{w}\" için tahmini hatırlama %{n} ({v}).",
+      "coach5.marked_consolidated_by_the_schedul": "Plana göre pekişmiş sayılıyor ama kendi cümlenizde hiç kullanılmadı: {w}.",
+      "coach5.x_word_is_scheduled_as_consolidate": "<b>{n}</b> kelime hiç üretim olmadan pekişmiş olarak planlanmış: {w}.",
+      "coach5.x_words_are_scheduled_as_consolida": "<b>{n}</b> kelime hiç üretim olmadan pekişmiş olarak planlanmış: {w}.",
+      "coach5.word_is_scheduled_as_consolidated_": "kelime hiç üretim olmadan pekişmiş olarak planlanmış: {w}.",
+      "coach5.words_are_scheduled_as_consolidate": "kelime hiç üretim olmadan pekişmiş olarak planlanmış: {w}.",
+      "coach5.review_x_at_risk_words_first": "⟳ Önce riskli {n} kelimeyi tekrar edin",
+      "coach5.review_x_at_risk_word_first": "⟳ Önce riskli {n} kelimeyi tekrar edin",
+      "coach5.prove_x_word_by_using_them": "✎ {n} kelimeyi kullanarak kanıtlayın",
+      "coach5.prove_x_words_by_using_them": "✎ {n} kelimeyi kullanarak kanıtlayın",
+      "coach5.x_accuracy_is_slipping": "{w} doğruluğu düşüyor",
+      "coach5.last_14_days_x_x_answers_vs_x_in_t": "Son 14 gün: %{n} ({m} yanıt); önceki 14 günde %{a} ({b}).",
+      "coach5.accuracy_drops_in_long_sessions": "Uzun oturumlarda doğruluk düşüyor",
+      "coach5.first_15_answers_of_a_day_x_after_": "Bir günün ilk 15 yanıtı: %{n}; sonrası: %{m}. Daha kısa oturumlar yardımcı olur.",
+      "coach5.you_answer_best_in_the_x": "En iyi yanıtlarınız {w} saatlerinde",
+      "coach5.x_x_x_answers_vs_x_x_x_schedule_ha": "{w}: %{n} ({m} yanıt); {v}: %{a} ({b}). Zor tekrarı {u} saatlerine planlayın.",
+      "coach5.x_vocabulary_lags_behind": "{w} kelime bilgisi geride kalıyor",
+      "coach5.average_mastery_x_across_x_words_a": "{m} kelimede ortalama ustalık %{n}; genelde %{a}.",
+      "coach5.your_xs_are_weaker": "Zayıf olduğunuz alan: {w}",
+      "coach5.average_mastery_x_across_x_xs_agai": "Ortalama ustalık %{n} — {w} kategorisinde {m} kelime; genel ortalama %{a}.",
+
+      // Adaptive Coach: drills
+      "coachdrill.question_x_of_x_x_difficulty_x_x": "Soru {n} / {m} · {w} · zorluk {a}/{b}",
+      "coachdrill.what_does_x_x_mean": "<b>{w}</b> ({v}) ne anlama gelir?",
+      "coachdrill.what_does_x_mean": "<b>{w}</b> ne anlama gelir?",
+      "coachdrill.what_does": "Ne anlama gelir:",
+      "coachdrill.mean": "?",
+      "coachdrill.complete_the_collocation_x": "Eşdizimliliği tamamlayın: <b>{w}</b>",
+      "coachdrill.complete_the_collocation": "Eşdizimliliği tamamlayın:",
+      "coachdrill.correct_difficulty_up": "Doğru. Zorluk arttı.",
+      "coachdrill.correct_difficulty_eased": "Doğru. Zorluk azaldı.",
+      "coachdrill.correct": "Doğru.",
+      "coachdrill.not_quite_correct_meaning_of_x_x_d": "Tam değil. {w} kelimesinin doğru anlamı: {v} Zorluk azaldı.",
+      "coachdrill.not_quite_correct_meaning_of_x_x": "Tam değil. {w} kelimesinin doğru anlamı: {v}",
+      "coachdrill.not_quite_correct_x_difficulty_eas": "Tam değil. Doğrusu: {w} Zorluk azaldı.",
+      "coachdrill.not_quite_correct_x": "Tam değil. Doğrusu: {w}",
+      "coachdrill.not_quite": "Tam değil.",
+      "coachdrill.drill_complete_x_x_correct": "Alıştırma tamamlandı: {n} / {m} doğru",
+      "coachdrill.last_x_drill_answers_x_correct_x": "Son {n} alıştırma yanıtı: %{m} doğru. {w}",
+      "coachdrill.drills_will_get_harder_automatical": "Alıştırmalar otomatik olarak zorlaşacak.",
+      "coachdrill.drills_will_use_easier_options_unt": "Daha kararlı olana kadar alıştırmalar daha kolay seçenekler kullanır.",
+      "coachdrill.difficulty_adapts_after_every_answ": "Zorluk her yanıttan sonra uyum sağlar.",
+      "coachdrill.meaning_level_x_collocation_level_": "Anlam seviyesi {n} · eşdizimlilik seviyesi {m} (1–5). Sonraki alıştırmanız bu seviyelerden başlar.",
+      "coachdrill.consolidate_before_moving_up": "◎ Yükselmeden önce pekiştirin",
+      "coachdrill.you_are_in_the_learning_zone": "Öğrenme bölgesindesiniz",
+      "coachdrill.start_adaptive_drill": "Uyarlanabilir alıştırmayı başlat",
+      "coachdrill.another_drill": "Başka bir alıştırma",
+      "coachdrill.see_result": "Sonucu gör",
+      "coachdrill.next": "Sonraki",
+      "coachdrill.add_at_least_4_words_with_meanings": "Uyarlanabilir alıştırmaların kilidini açmak için Öğrenme Laboratuvarınıza anlamlı en az 4 kelime ekleyin.",
+      "coachdrill.not_enough_varied_material_yet_for": "Bu alıştırma için henüz yeterince çeşitli materyal yok. Eşdizimliliği olan daha fazla kelime ekleyin.",
+      "coachdrill.you_mixed_these_up_in_drills": "Alıştırmalarda bunları karıştırdınız:",
+
+      // Progress dashboard
+      "prog5.strongest_skill_x_x_weakest_x_x": "En güçlü beceri: <b>{w}</b> (%{n}). En zayıf: <b>{v}</b> (%{m}).",
+      "prog5.you_practise_most_on_x": "En çok <b>{w}</b> alıştırma yapıyorsunuz.",
+      "prog5.x_word_is_due_for_review_right_now": "<b>{n}</b> kelimenin tekrar zamanı şu an geldi.",
+      "prog5.x_words_are_due_for_review_right_n": "<b>{n}</b> kelimenin tekrar zamanı şu an geldi.",
+      "prog5.lowest_average_mastery_is_at_x_x_a": "En düşük ortalama ustalık <b>{w}</b> seviyesinde (%{n}) — yeniden ele almak için iyi bir seviye.",
+      "prog5.grammar_items_overall_x_correct_x_": "Genel dilbilgisi maddeleri: {n} doğru, {m} yanlış.",
+      "prog5.based_on_the_latest_x_outputs": "Son {n} çıktıya dayanır.",
+      "prog5.x_of_x_practice_answers_today": "Bugünkü alıştırma yanıtları: {n} / {m}",
+      "prog5.x_day": "{n}/gün",
+      "prog5.x_days": "{n} gün",
+      "prog5.x_lapses_x_misses": "{n} unutma · {m} hata",
+      "prog5.x_lapses_x_miss": "{n} unutma · {m} hata",
+      "prog5.x_lapse_x_misses": "{n} unutma · {m} hata",
+      "prog5.x_lapse_x_miss": "{n} unutma · {m} hata",
+      "prog5.x_lapses": "{n} unutma",
+      "prog5.x_lapse": "{n} unutma",
+      "prog5.x_misses": "{n} hata",
+      "prog5.x_miss": "{n} hata",
+      "prog5.no_saved_outputs_yet_save_a_result": "Henüz kayıtlı çıktı yok. Bir sonucu",
+      "prog5.button_to_see_stats_here": "düğmesiyle kaydedin, istatistikler burada görünsün.",
+      "prog5.no_learning_lab_practice_recorded_": "Bu tarayıcıda henüz Öğrenme Laboratuvarı alıştırması kaydedilmedi. Kelime Merkezi'nden kelime ekleyin ve Lab'da alıştırma yapın — ilerlemeniz burada otomatik olarak görünecek.",
+
+      // Dictionary+
+      "dictp.find_meaning": "Anlamı bul",
+      "dictp.best_match_meaning_x": "En iyi eşleşme: anlam {n}",
+      "dictp.closest_meaning_x_but_meaning_x_is": "En yakını: anlam {n}, ancak anlam {m} da olabilir.",
+      "dictp.add_a_word_that_goes_with_it_for_e": "Onunla giden bir kelime ekleyin (örneğin bir nesne, bir edat veya bir konu sözcüğü) ve yeniden deneyin.",
+      "dictp.no_word_building_pattern_is_attest": "Bu kelimenin ailesinde kanıtlanmış bir kelime türetme kalıbı yok.",
+
+      // Nested terms (used only inside patterns)
+      "nest.recall": "Hatırlama",
+      "nest.context": "Bağlam",
+      "nest.grammar": "Dilbilgisi",
+      "nest.production": "Üretim",
+      "nest.sundays": "Pazar günleri",
+      "nest.mondays": "Pazartesi günleri",
+      "nest.tuesdays": "Salı günleri",
+      "nest.wednesdays": "Çarşamba günleri",
+      "nest.thursdays": "Perşembe günleri",
+      "nest.fridays": "Cuma günleri",
+      "nest.saturdays": "Cumartesi günleri",
+      "nest.morning": "sabah",
+      "nest.afternoon": "öğleden sonra",
+      "nest.evening": "akşam",
+      "nest.night": "gece",
+      "nest.noun": "isimler",
+      "nest.verb": "fiiller",
+      "nest.adjective": "sıfatlar",
+      "nest.adverb": "zarflar",
+      "nest.phrase": "ifadeler",
+
+      // Progress dashboard
+      "prog5.you_are_in_the_learning_zone": "◎ Öğrenme bölgesindesiniz",
+      "prog5.x_x_words": "{w} · {n} kelime",
+      "prog5.x_x_word": "{w} · {n} kelime",
+      "prog5.x_answers_on_x_active_days_in_this": "Bu dönemde {m} etkin günde {n} yanıt.",
+      "prog5.x_answer_on_x_active_days_in_this_": "Bu dönemde {m} etkin günde {n} yanıt.",
+      "prog5.practice_answers_per_day_last_30_d": "Günlük alıştırma yanıtları, son 30 gün",
+      "prog5.cloze_context": "Boşluk doldurma (bağlam)",
+      "prog5.today_x": "Bugün: {n}",
+      "prog5.these_x_words_are_in_your_learning": "Bu {n} kelime Öğrenme Laboratuvarınızda.",
+      "prog5.these_x_word_are_in_your_learning_": "Bu {n} kelime Öğrenme Laboratuvarınızda.",
+
+      // Adaptive Coach
+      "coach5.retention_falling": "akılda kalma azalıyor",
+      "coach5.forgotten_x": "{n} kez unutuldu",
+
+      // Learning Lab: dynamic text
+      "lab5.you_re_caught_up": "<em>Hepsi tamam.</em>",
+      "lab5.your_next_word_is_due_in_x_min_you": "Sıradaki kelimenizin zamanı {n} dk sonra geliyor. Yine de ileriye dönük tekrar edebilirsiniz — puanlamalar kelimeleri her zamanki gibi planlar.",
+      "lab5.your_next_word_is_due_in_x_h_you_c": "Sıradaki kelimenizin zamanı {n} sa sonra geliyor. Yine de ileriye dönük tekrar edebilirsiniz — puanlamalar kelimeleri her zamanki gibi planlar.",
+      "lab5.your_next_word_is_due_in_x_d_you_c": "Sıradaki kelimenizin zamanı {n} gün sonra geliyor. Yine de ileriye dönük tekrar edebilirsiniz — puanlamalar kelimeleri her zamanki gibi planlar.",
+      "lab5.automatic_checks_cover_form_only_c": "Otomatik kontroller yalnızca biçimi kapsar. Anlamı ve dilbilgisini model cümleyle karşılaştırın, sonra dürüst olun:",
+      "lab5.focus_x": "Odak: {w}",
+      "lab5.uses_x_any_form": "\"{w}\" kelimesini kullanıyor (herhangi bir biçimde)",
+      "lab5.reads_as_a_full_sentence_6_words_c": "Tam cümle gibi okunuyor: 6+ kelime, büyük harf, son noktalama",
+      "lab5.original_not_a_copy_of_the_example": "Özgün — örneğin kopyası değil",
+      "lab5.none_of_your_saved_words_has_an_ex": "Kayıtlı kelimelerinizin hiçbirinin kelimeyi içeren bir örnek cümlesi yok, bu yüzden bağlam alıştırması henüz mümkün değil. Kelime Merkezi'nden yeni bir set ekleyin.",
+      "lab5.the_word_is_x": "Kelime: <b>{w}</b>.",
+      "lab5.the_word_is": "Kelime:",
+      "lab5.write_one_original_sentence_using_": "<b>{w}</b> ile özgün bir cümle yazın.",
+      "lab5.write_one_original_sentence_using": "Şu kelimeyle özgün bir cümle yazın:",
+      "lab5.same_set": "aynı set",
+      "lab5.niron_lab": "NIRON LAB",
+      "lab5.the_word_is_x_2": "Kelime: {w}",
+      "lab5.write_one_original_sentence_using__2": "{w} ile özgün bir cümle yazın",
     }
   };
 
@@ -2176,7 +2767,7 @@
     '.vh-card-text,.vh-word,.vh-card-word,.vhs-word,.vhs-chips,.vhs-pos,.vhs-meta b,.nd-def,.nd-ex,.nd-pat-p,.nd-err,.nd-gram';
   // Whole-element matching only for pure formatting tags (never <span>: modules use spans as hooks).
   var INLINE = { B:1, I:1, EM:1, STRONG:1, SMALL:1, U:1, BR:1, MARK:1 };
-  var AUTO = null, PATS = null, TRACK = [], MARKS = [], REPLACED = null, busy = false, mo = null, pending = [], timer = null;
+  var AUTO = null, NEST = null, PATS = null, TRACK = [], MARKS = [], REPLACED = null, busy = false, mo = null, pending = [], timer = null;
 
   function norm(s) {
     return String(s).replace(/[\u2018\u2019]/g, "'").replace(/[\u201C\u201D]/g, '"').replace(/\s+/g, ' ').trim();
@@ -2184,20 +2775,24 @@
   function stripTags(s) { return String(s).replace(/<[^>]*>/g, ''); }
 
   function buildAuto() {
-    AUTO = Object.create(null); PATS = [];
+    AUTO = Object.create(null); NEST = Object.create(null); PATS = [];
     for (var k in DICT.en) {
       if (!has(DICT.en, k)) continue;
       var en = norm(DICT.en[k]);
+      // 'nest.*' entries (weekdays, parts of speech, ...) are only used inside patterns, never as stand-alone matches,
+      // so learner content such as a dictionary part-of-speech label can never be rewritten.
+      if (k.indexOf('nest.') === 0) { NEST[en] = k; continue; }
       if (/\{[a-z]+\}/.test(en)) {
         var names = [];
-        var src = en.replace(/[.*+?^$()|[\]\\]/g, '\\$&').replace(/\{([a-z]+)\}/g, function (_, n) { names.push(n); return /^[nmd]$/.test(n) ? '(\\d+)' : '(.+?)'; });
+        var src = en.replace(/[.*+?^$()|[\]\\]/g, '\\$&').replace(/\{([a-z]+)\}/g, function (_, n) { names.push(n); return /^[nmdabcpk]$/.test(n) ? '(\\d+)' : '(.+?)'; });
         PATS.push({ re: new RegExp('^' + src + '$'), names: names, key: k });
       } else if (!AUTO[en]) { AUTO[en] = k; }
     }
   }
 
   // English text -> translation for the active language, or null when there is no exact match.
-  function autoText(s) {
+  function autoText(s, depth) {
+    depth = depth || 0;
     var lang = getLang();
     if (lang === 'en') return null;
     if (!AUTO) buildAuto();
@@ -2205,6 +2800,9 @@
     if (!n) return null;
     var k = AUTO[n], v;
     if (k) { v = lookup(lang, k); return v === undefined ? null : v; }
+    // Symbol-prefixed titles ("\u2691 Production accuracy is slipping"): translate the text and keep the symbol.
+    var gm = /^([^\w\s"'(\[\u0600-\u06FF]{1,2}) (.+)$/.exec(n);
+    if (gm && depth < 3) { var gr = autoText(gm[2], depth + 1); if (gr !== null) return gm[1] + ' ' + gr; }
     for (var i = 0; i < PATS.length; i++) {
       var m = PATS[i].re.exec(n);
       if (!m) continue;
@@ -2212,9 +2810,15 @@
       if (v === undefined) continue;
       return v.replace(/\{([a-z]+)\}/g, function (_, name) {
         var j = PATS[i].names.indexOf(name), cap = j >= 0 ? m[j + 1] : '';
-        var ck = AUTO[norm(cap)], cv = ck ? lookup(lang, ck) : undefined;
+        var nc = norm(cap), ck = NEST[nc] || AUTO[nc], cv = ck ? lookup(lang, ck) : undefined;
+        if (cv === undefined && depth < 3 && /[A-Za-z]{3,}/.test(cap)) { var rv = autoText(cap, depth + 1); if (rv !== null) cv = rv; }
         return cv === undefined ? cap : cv;
       });
+    }
+    if (n.indexOf(' \u00b7 ') !== -1 && depth < 3) {
+      var parts = n.split(' \u00b7 '), outp = [];
+      for (var q = 0; q < parts.length; q++) { var pv = autoText(parts[q], depth + 1); if (pv === null) return null; outp.push(pv); }
+      return outp.join(' \u00b7 ');
     }
     return null;
   }
@@ -2262,10 +2866,8 @@
     if (el.querySelector('button,input,select,textarea,[onclick],a[href]')) return;
     var n = norm(el.textContent);
     if (n.length < 8 || n.length > 520) return;
-    var k = AUTO[n];
-    if (!k) return;
-    var v = lookup(getLang(), k);
-    if (v === undefined) return;
+    var v = autoText(n);
+    if (v === null) return;
     var orig = el.innerHTML;
     el.innerHTML = v;
     TRACK.push({ k: 'h', e: el, o: orig, v: el.innerHTML });
@@ -2350,6 +2952,15 @@
     mo.observe(root.document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ATTRS });
   }
 
+  // Add entries at runtime: extend({ key: [en, fa, tr], ... }). Existing keys are never overwritten.
+  function extend(entries) {
+    for (var k in entries) {
+      if (!has(entries, k) || has(DICT.en, k)) continue;
+      DICT.en[k] = entries[k][0]; DICT.fa[k] = entries[k][1]; DICT.tr[k] = entries[k][2];
+    }
+    AUTO = null;
+  }
+
   // Called by setLang(): restore English, then translate everything for the active language.
   function refresh() {
     if (!root.document || !root.document.body) return;
@@ -2362,7 +2973,7 @@
     if (mo) mo.takeRecords();
   }
 
-  var api = { t: t, apply: apply, refresh: refresh, translateTree: translateTree, autoText: autoText, getLang: getLang, supported: SUPPORTED.slice(), dict: DICT };
+  var api = { t: t, apply: apply, refresh: refresh, extend: extend, translateTree: translateTree, autoText: autoText, getLang: getLang, supported: SUPPORTED.slice(), dict: DICT };
 
   root.NIRON_I18N = api;
   root.t = t;
