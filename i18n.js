@@ -2734,9 +2734,8 @@
       } else {
         el.setAttribute('lang', lang);
         el.setAttribute('data-i18n-lang', '1');
-        // The page itself stays LTR. A Persian string that embeds Latin words (NIRON, CEFR, ...)
-        // would show in scrambled order inside an LTR parent, so only those strings are
-        // rendered as an isolated RTL run. Pure-Persian and Turkish elements are untouched.
+        // Persian strings that embed Latin words (NIRON, CEFR, ...) are rendered as an isolated RTL run so the
+        // word order stays correct. (The page itself is dir=rtl in Persian; see setLang in index.html.)
         if (lang === 'fa' && /[A-Za-z]/.test(txt)) el.setAttribute('dir', 'rtl');
         else el.removeAttribute('dir');
       }
